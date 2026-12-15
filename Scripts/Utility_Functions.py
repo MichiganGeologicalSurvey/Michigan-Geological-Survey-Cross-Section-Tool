@@ -33,8 +33,8 @@ class management:
                 arcpy.CheckOutExtension("3D")
             else:
                 raise "LicenseError"
-            if arcpy.CheckExtension("LocationReferencing") == "Available":
-                arcpy.CheckOutExtension("LocationReferencing")
+            if arcpy.CheckExtension("LinearReferencing") == "Available":
+                arcpy.CheckOutExtension("LinearReferencing")
             else:
                 raise "LicenseError"
         except "LicenseError":
