@@ -12,7 +12,8 @@
    6. Reference grid.
 5. Generate individual portions of the full cross-section tool to make adjustments.
 
-## **IMPORTANT NOTE: These tools were tested with ArcGIS Pro 3.6.0. Issues may be present in other versions.**
+## **IMPORTANT NOTE: These tools were tested with ArcGIS Pro 3.8.0. Issues may be present in other versions.**
+## Extensions required for the tools include Linear Referencing, Spatial Analyst, and 3D Analyst
 
 ---
 
